@@ -2,7 +2,9 @@
 
 # NextFlow
 
-> この非公開リポジトリは Framework 仕様を基に作成されています。実装、リリース、運用準備は個別に審査が必要です。Framework の元資料と履歴は保持されています。
+[ワークフローと受入確認（英語）](docs/WORKFLOW.md)
+
+> この公開ドキュメントリポジトリは Framework 仕様に基づいています。実装、リリース、運用準備は個別に審査が必要です。Framework の元資料と履歴は保持されています。
 >
 > [原仕様](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextFlow/README.md) · [計画と分析](https://github.com/human-centered-computing/nextroadmap/tree/main/NextFlow)
 

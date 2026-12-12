@@ -2,7 +2,9 @@
 
 # NextFlow
 
-> This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
+[Workflow and acceptance checks](docs/WORKFLOW.md)
+
+> This public documentation repository is based on the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
 >
 > [Source specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextFlow/README.md) · [Planning and analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextFlow)
 
