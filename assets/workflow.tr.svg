@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" lang="tr" role="img" aria-labelledby="title desc" font-family="system-ui,sans-serif" font-size="16">
+  <title id="title">NextFlow · Sürümlü süreçler ve durma koşulları</title>
+  <desc id="desc">Tetikleyiciyi ve sorumluyu belirle → Adımları ve hataları tanımla → İzinli örnekleri dene → İnsan kararını doğrula → Çalışma sonucunu kaydet. Girdiler, yetkiler ya da gerekli insan kararı eksikse, geçersizse veya başka sürüme aitse ilerleme.</desc>
+  <rect width="640" height="365" rx="14" fill="#eef6f4"/>
+  <text x="32" y="34" fill="#16464a" font-weight="700">NextFlow · Sürümlü süreçler ve durma koşulları</text>
+  <rect x="32" y="55" width="576" height="40" rx="8" fill="#f7f5f1" stroke="#275f62"/>
+  <text x="51" y="80" fill="#16464a">1. Tetikleyiciyi ve sorumluyu belirle</text>
+  <rect x="32" y="115" width="576" height="40" rx="8" fill="#f7f5f1" stroke="#275f62"/>
+  <text x="51" y="140" fill="#16464a">2. Adımları ve hataları tanımla</text>
+  <rect x="32" y="175" width="576" height="40" rx="8" fill="#f7f5f1" stroke="#275f62"/>
+  <text x="51" y="200" fill="#16464a">3. İzinli örnekleri dene</text>
+  <rect x="32" y="235" width="576" height="40" rx="8" fill="#f7f5f1" stroke="#275f62"/>
+  <text x="51" y="260" fill="#16464a">4. İnsan kararını doğrula</text>
+  <rect x="32" y="295" width="576" height="40" rx="8" fill="#f7f5f1" stroke="#275f62"/>
+  <text x="51" y="320" fill="#16464a">5. Çalışma sonucunu kaydet</text>
+  <path d="M320 95v15m-5 -5l5 5 5 -5" fill="none" stroke="#275f62" stroke-width="2"/>
+  <path d="M320 155v15m-5 -5l5 5 5 -5" fill="none" stroke="#275f62" stroke-width="2"/>
+  <path d="M320 215v15m-5 -5l5 5 5 -5" fill="none" stroke="#275f62" stroke-width="2"/>
+  <path d="M320 275v15m-5 -5l5 5 5 -5" fill="none" stroke="#275f62" stroke-width="2"/>
+</svg>

@@ -2,7 +2,9 @@
 
 # NextFlow
 
-> Este repositorio privado parte de la especificación del Framework. La implementación, la publicación y la preparación operativa requieren una revisión por separado. Se conservan el material y el historial originales del Framework.
+[Flujo de trabajo y criterios de aceptación (inglés)](docs/WORKFLOW.md)
+
+> Este repositorio público de documentación se basa en la especificación del Framework. La implementación, la publicación y la preparación operativa requieren una revisión por separado. Se conservan el material y el historial originales del Framework.
 >
 > [Especificación original](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextFlow/README.md) · [Planificación y análisis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextFlow)
 

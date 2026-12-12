@@ -2,7 +2,9 @@
 
 # NextFlow
 
-> Ev depo ya taybet li gorî taybetmendiyên Framework hatiye destpêkirin. Pêkanîn, weşandin û amadebûna xebitandinê pêdivî bi nirxandina cuda heye. Belge û dîroka orîjînal a Framework tên parastin.
+[Herikîna kar û kontrolên pejirandinê (Îngilîzî)](docs/WORKFLOW.md)
+
+> Ev depoya belgekirinê ya giştî li ser bingeha taybetmendiyên Framework e. Pêkanîn, weşandin û amadebûna xebitandinê pêdivî bi nirxandina cuda heye. Belge û dîroka orîjînal a Framework tên parastin.
 >
 > [Taybetmendiyên çavkaniyê](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextFlow/README.md) · [Plansazî û analîz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextFlow)
 
